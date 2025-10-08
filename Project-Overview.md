@@ -13,11 +13,10 @@ Hiện nay, sinh viên thường phải trao đổi tài liệu hoặc dụng c�
 - 🌀 Thông tin bị **trôi nhanh** và không được tổ chức khoa học.  
 - 🚫 Không có một **nền tảng chuyên biệt** dành riêng cho sinh viên trong trường.
 
-👉 **StudyShare ra đời** với mong muốn xây dựng một hệ thống **tập trung – minh bạch – tiện lợi**, giúp sinh viên:
+👉 **StudyShare ra đời** với mục tiêu xây dựng một không gian **tập trung – rõ ràng – tiện lợi**, nơi sinh viên có thể:
 
-- 📚 Dễ dàng **tìm kiếm**, **chia sẻ**, và **đánh giá** tài liệu học tập.  
-- 🔄 **Kết nối nhu cầu** mua/bán/tặng các dụng cụ học tập.  
-- 🤝 **Tạo cộng đồng học tập** hỗ trợ lẫn nhau trong cùng môi trường đại học.
+- 📚 **Tìm tài liệu và dụng cụ học tập nhanh chóng**, không còn mất thời gian lục tìm trên nhiều nhóm.  
+- 🔄 **Kết nối dễ dàng** giữa người cần và người có — từ mua, bán cho đến tặng lại, tất cả diễn ra ngay trong một nền tảng duy nhất.
 
 ---
 
