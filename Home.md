@@ -34,8 +34,8 @@ Thay vì phải tìm kiếm rời rạc qua nhiều nhóm Facebook, Zalo hay Tel
 ## 🧑‍💻 **Thành viên của nhóm**
 
 1. Trần Nam Sơn - 2212956 - Nhóm trưởng
-2. Hồ Quốc Khương - 
-3
+2. Hồ Quốc Khương - 2211709 - Thành viên
+3. 
    
 
 StudyShare rất hoan nghênh mọi đóng góp từ cộng đồng sinh viên 🎉  
