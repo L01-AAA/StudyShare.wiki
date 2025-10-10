@@ -7,7 +7,7 @@
 
 **StudyShare** là nền tảng dành cho sinh viên **Trường Đại học Bách Khoa**, giúp **tìm kiếm**, **chia sẻ** và **kết nối** tài liệu cũng như dụng cụ học tập một cách **tập trung – rõ ràng – tiện lợi**.
 
-Thay vì phải tìm kiếm rời rạc qua nhiều nhóm Facebook, Zalo hay Telegram, StudyShare mang tất cả về **một nơi duy nhất**, giúp việc học tập trở nên dễ dàng và hiệu quả hơn.
+Thay vì phải tìm kiếm rời rạc qua nhiều nhóm Facebook, Chợ Tốt,... StudyShare mang tất cả về **một nơi duy nhất**, giúp việc học tập trở nên dễ dàng và hiệu quả hơn.
 
 ---
 
