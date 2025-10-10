@@ -35,7 +35,7 @@ Thay vì phải tìm kiếm rời rạc qua nhiều nhóm Facebook, Zalo hay Tel
 
 1. Trần Nam Sơn - 2212956 - Nhóm trưởng
 2. Hồ Quốc Khương - 2211709 - Thành viên
-3. 
+3. Phạm Quốc Toàn - 2213539 - Thành viên
    
 
 StudyShare rất hoan nghênh mọi đóng góp từ cộng đồng sinh viên 🎉  
