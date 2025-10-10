@@ -34,9 +34,5 @@ Thay vì phải tìm kiếm rời rạc qua nhiều nhóm Facebook, Zalo hay Tel
 
 > 🧠 *“Chia sẻ là cách học nhanh nhất” — Hãy cùng nhau xây dựng một cộng đồng học tập mạnh mẽ tại Bách Khoa!*
 
-<div align="center">
-  <a href="[URL_TRANG_SAU](https://github.com/L01-AAA/StudyShare/wiki/01.-Project-Overview)" style="float:right; text-decoration:none;">
-    Trang tiếp ➡️
-  </a>
-</div>
+[Trang tiếp](./01.-Project-Overview)  </td>
 
